@@ -1,0 +1,13 @@
+interface:
+  display_name: 高质量PPT制作
+  short_description: 从叙事策划、视觉设计到数据校验和逐页验收的专业演示文稿制作工作流
+  default_prompt: 使用 $premium-ppt 将我的材料制作成内容严谨、专业美观、可编辑的高质量PPT，并完成逐页质量检查。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
